@@ -13,22 +13,23 @@
     body {
       margin: 0;
       min-height: 100vh;
-      background: #111;
-      color: white;
-      font-family: Arial, sans-serif;
-    }
-
-    .content {
-      position: relative;
-      min-height: 100vh;
+      min-height: 100svh;
+      padding: 16px;
       display: flex;
       justify-content: center;
       align-items: center;
+      background: #111;
+      color: #f5f5f5;
+      font: 16px Arial, sans-serif;
     }
 
-    .logo {
-      width: min(280px, 60vw);
-      height: auto;
+    .content {
+      width: 100%;
+      min-height: calc(100vh - 32px);
+      min-height: calc(100svh - 32px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
 
     nav {
@@ -46,18 +47,112 @@
       text-decoration: none;
     }
 
-    .join-button:hover {
-      background: #6243d0;
+    .signup-card {
+      width: min(100%, 380px);
+      padding: 28px;
+      border: 1px solid #383a45;
+      border-radius: 16px;
+      background: #1b1c24;
+      box-shadow: 0 18px 60px #0008;
+    }
+
+    .logo {
+      display: block;
+      width: min(180px, 70%);
+      max-height: 70px;
+      object-fit: contain;
+      margin: 0 auto 22px;
+    }
+
+    h1, .intro {
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+    }
+
+    .intro {
+      margin: 0 0 22px;
+      color: #b9bbc7;
+    }
+
+    label {
+      display: block;
+      margin: 14px 0 6px;
+      color: #d8d9e0;
+      font-size: 14px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #454752;
+      border-radius: 8px;
+      background: #111218;
+      color: white;
+    }
+
+    .signup-button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      border: 0;
+      border-radius: 8px;
+      background: #7657e8;
+      color: white;
+      font-weight: bold;
+      opacity: .6;
+      cursor: not-allowed;
+    }
+
+    .demo-note {
+      margin: 14px 0 0;
+      color: #b9bbc7;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-height: 500px) {
+      .content {
+        align-items: flex-start;
+      }
+
+      .signup-card {
+        margin: 48px 0 16px;
+      }
     }
   </style>
 </head>
+
 <body>
   <main class="content">
-    <img class="logo" src="logo.png" alt="Scarred">
-
     <nav>
       <a class="join-button" href="login.html">Log In</a>
     </nav>
+
+    <section class="signup-card">
+      <img class="logo" src="logo.png" alt="Scarred">
+
+      <h1>Create an account</h1>
+      <p class="intro">Join the community and start playing.</p>
+
+      <form>
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Type a demo username">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Type a demo email">
+
+        <button class="signup-button" type="button" disabled>
+          Sign Up
+        </button>
+      </form>
+
+      <p class="demo-note">Visual demo only — nothing is submitted or saved.</p>
+    </section>
   </main>
 </body>
 </html>
+
