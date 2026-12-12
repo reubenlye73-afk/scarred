@@ -19,6 +19,7 @@ if (signupForm) {
       email: form.get("email").trim(),
       password: form.get("password"),
       options: {
+        emailRedirectTo: `${window.location.origin}/login.html`,
         data: {
           username: form.get("username").trim(),
           birthday: form.get("birthday")
@@ -54,5 +55,3 @@ if (loginForm) {
     }
   });
 }
-
-
