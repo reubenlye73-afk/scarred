@@ -5,3 +5,7 @@
   align-items: center;     /* centers horizontally */
 
 }
+body {
+  background-color: #2e2e2e;
+  color: white;
+}
