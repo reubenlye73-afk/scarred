@@ -11,32 +11,50 @@
    <a href=" " class="discord">discord</a>
    <a href="https://yapin.gg/invite/3AYTiHNSTV" class="yapin">yapin</a>
 
-<body>
-  <main class="content">
-    <nav>
-      <a class="join-button" href="login.html">Log In</a>
-    </nav>
+  <body>
+  <a class="login-link" href="/login">Log In</a>
 
-      <section class="signup-card"
+  <main>
+    <h1 class="logo">Scarred</h1>
 
-      <h1>Create an account</h1>
-      <p class="intro">Join the community and start playing.</p>
+    <section class="signup-card" aria-labelledby="signup-title">
+      <h2 id="signup-title">Create your account</h2>
 
       <form>
-        <label for="username">Username</label>
-        <input id="username" type="text" placeholder="Type a demo username">
+        <input
+          type="text"
+          name="username"
+          placeholder="Username"
+          aria-label="Username"
+          autocomplete="username"
+        >
 
-        <label for="email">Email</label>
-        <input id="email" type="email" placeholder="Type a demo email">
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          aria-label="Email"
+          autocomplete="email"
+        >
 
-        <button class="signup-button" type="button" disabled>
-          Sign Up
-        </button>
+        <input
+          type="date"
+          name="birthday"
+          aria-label="Birthday"
+          autocomplete="bday"
+        >
+
+        <input
+          type="password"
+          name="password"
+          placeholder="Password"
+          aria-label="Password"
+          autocomplete="new-password"
+        >
+
+        <button type="button" disabled>Sign Up</button>
       </form>
-
-      <p class="demo-note">Visual demo only — nothing is submitted or saved.</p>
     </section>
   </main>
 </body>
 </html>
-
