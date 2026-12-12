@@ -202,3 +202,20 @@ input:focus {
     padding: 9px 12px;
   }
 }
+.login-prompt {
+  margin: 18px 0 0;
+  color: #b9bbc7;
+  font-size: 14px;
+  text-align: center;
+}
+
+.login-prompt a {
+  color: #f5a17d;
+  text-decoration: none;
+}
+
+.login-prompt a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
