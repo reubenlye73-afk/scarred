@@ -18,10 +18,11 @@ body {
   background: #262424;
   color: #f5f5f5;
   font: 16px Arial, sans-serif;
+  overflow-x: hidden;
 }
 
 .join-button {
-  position: absolute;
+  position: fixed;
   z-index: 2;
   top: 16px;
   right: 16px;
@@ -31,6 +32,11 @@ body {
   background: #ce6b40;
   color: #fff;
   text-decoration: none;
+}
+
+.join-button:hover,
+.social-button:hover {
+  background: #b95731;
 }
 
 .logocenter {
@@ -130,20 +136,27 @@ input:focus {
 .site-links {
   display: flex;
   justify-content: flex-start;
-  gap: 24px;
+  gap: 12px;
   margin-top: auto;
   padding: 16px 0 4px;
 }
 
-
-.site-links a {
-  color: #f5a17d;
+.social-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #ce6b40;
+  color: #fff;
   text-decoration: none;
 }
 
-.site-links a:hover {
-  color: #fff;
-  text-decoration: underline;
+.social-button img {
+  display: block;
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
 }
 
 @media (max-height: 650px) {
@@ -172,5 +185,15 @@ input:focus {
 
   .site-links {
     padding-top: 8px;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-links {
+    flex-wrap: wrap;
+  }
+
+  .social-button {
+    padding: 9px 12px;
   }
 }
