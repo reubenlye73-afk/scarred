@@ -129,10 +129,12 @@ input:focus {
 
 .site-links {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 24px;
+  margin-top: auto;
   padding: 16px 0 4px;
 }
+
 
 .site-links a {
   color: #f5a17d;
