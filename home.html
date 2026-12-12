@@ -4,37 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Scarred — Home</title>
-  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="app.css">
   <script type="module" src="home.js"></script>
-
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="home.html">
+    <a class="brand" href="home.html" aria-label="Scarred home">
       <img src="logo.png" alt="Scarred">
     </a>
 
-    <nav class="top-actions">
-      <span id="welcome">Welcome</span>
-      <button id="logout" class="logout-button" type="button">Log Out</button>
-    </nav>
+    <a class="hero-button" href="create.html">Create</a>
   </header>
 
-  <main class="page">
-    <aside class="sidebar">
-      <a class="nav-link active" href="#home">⌂ <span>Home</span></a>
-      <a class="nav-link" href="#discover">◈ <span>Discover</span></a>
-      <a class="nav-link" href="#favorites">☆ <span>Favorites</span></a>
-    </aside>
-    <section class="game-section">
-  <div class="section-heading">
-    <h2>Your games</h2>
-    <a href="create.html">Create a game</a>
-  </div>
-  <div id="my-games" class="game-grid"></div>
-  <p id="games-status" role="status"></p>
-</section> 
+  <main class="content">
+    <section class="hero">
+      <p class="eyebrow">SCARRED STUDIO</p>
+      <h1>Your experiences</h1>
+      <p>Upload a .scrd project or find one of your games below.</p>
+      <a class="hero-button" href="create.html">Create an experience</a>
+    </section>
+
+    <section class="game-section" aria-labelledby="games-heading">
+      <div class="section-heading">
+        <h2 id="games-heading">Your games</h2>
+        <a href="create.html">Create a game</a>
+      </div>
+
+      <div id="my-games" class="game-grid"></div>
+      <p id="games-status" role="status" aria-live="polite"></p>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <a
+      class="yapin-link"
+      href="https://yapin.gg/invite/3AYTiHNSTV"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img src="yapin.png" alt="">
+      <span>Yapin</span>
+    </a>
+  </footer>
 </body>
 </html>
 
