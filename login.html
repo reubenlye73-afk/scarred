@@ -7,59 +7,43 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="join-button" href="index.html">Sign Up</a>
+  <header class="topbar">
+  <a class="button top-login" href="login.html">Log In</a>
+</header>
 
-  <header class="logocenter">
-    <a href="index.html" aria-label="Scarred home">
-      <img src="logo.png" alt="Scarred">
-    </a>
-  </header>
+<main class="main">
+  <a class="brand" href="signup.html"><img src="logo.png" alt="Scarred"></a>
 
-  <main class="content">
-    <section class="signup-card">
+  <section class="auth-card">
+    <form id="login-form">
       <h1>Welcome back</h1>
-      <p class="intro">Log in to your Scarred account.</p>
 
-      <form>
-        <label for="email">Username, email</label>
-        <input
-          id="Username, email"
-          name="Username, email"
-          type="Username, email"
-          placeholder="Username, email"
-          autocomplete="Username, email"
-        >
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
 
-        <label for="password">Password</label>
-        <input
-          id="password"
-          name="password"
-          type="password"
-          placeholder="Enter your password"
-          autocomplete="current-password"
-        >
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password"
+             autocomplete="current-password" required>
 
-        <button class="signup-button" type="button" disabled>
-          Log In
-        </button>
-      </form>
+      <button class="button submit-button" type="submit">Log In</button>
+      <p class="status" id="status" role="status"></p>
+      <p class="switch-text">Need an account? <a href="signup.html">Sign up</a></p>
+    </form>
+  </section>
+</main>
 
-      <p class="demo-note">Visual demo only — nothing is submitted or saved.</p>
-      <p class="login-prompt">
-        Need an account? <a href="signup">Sign up</a>
-      </p>
-    </section>
-  </main>
+<script type="module" src="auth.js"></script>
+  
+  <footer class="social-links">
+  <a class="button social-button"
+     href="https://yapin.gg/invite/3AYTiHNSTV"
+     target="_blank"
+     rel="noopener noreferrer">
+    <img src="yapin.png" alt="">
+    <span>Yapin'</span>
+  </a>
+</footer>
 
-  <footer class="site-links">
-      <a class="social-button"
-       href="https://yapin.gg/invite/3AYTiHNSTV"
-       target="_blank"
-       rel="noopener noreferrer">
-      <img src="yapin.png" alt="">
-      <span>Yapin'</span>
-    </a>
-  </footer>
 </body>
 </html>
 
