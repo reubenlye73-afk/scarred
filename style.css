@@ -8,61 +8,66 @@ html {
 }
 
 body {
-  position: relative;
   display: flex;
   min-height: 100vh;
   min-height: 100svh;
   flex-direction: column;
   margin: 0;
   padding: 20px;
+  overflow-x: hidden;
   background: #262424;
   color: #f5f5f5;
   font: 16px Arial, sans-serif;
-  overflow-x: hidden;
 }
 
-.join-button {
-  position: fixed;
+.topbar {
+  position: absolute;
   z-index: 2;
   top: 16px;
   right: 16px;
+}
+
+.button {
   display: inline-block;
-  padding: 10px 16px;
+  border: 0;
   border-radius: 8px;
   background: #ce6b40;
   color: #fff;
+  font: inherit;
   text-decoration: none;
+  cursor: pointer;
 }
 
-.join-button:hover,
-.social-button:hover {
+.button:hover {
   background: #b95731;
 }
 
-.logocenter {
-  display: flex;
-  min-height: 90px;
-  justify-content: center;
-  align-items: center;
-  padding: 30px 100px 60px;
+.top-login {
+  padding: 10px 16px;
 }
 
-.logocenter img {
+.main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 0 20px;
+}
+
+.brand {
+  display: block;
+  margin-bottom: 24px;
+}
+
+.brand img {
   display: block;
   width: min(320px, 60vw);
   max-height: 100px;
   object-fit: contain;
 }
 
-.content {
-  display: flex;
-  flex: 1;
-  justify-content: center;
-  align-items: center;
-  padding: 16px 0;
-}
-
-.signup-card {
+.auth-card {
   width: min(100%, 380px);
   padding: 28px;
   border: 1px solid #383a45;
@@ -71,19 +76,10 @@ body {
   box-shadow: 0 18px 60px #0008;
 }
 
-h1,
-.intro {
-  text-align: center;
-}
-
 h1 {
-  margin: 0 0 8px;
-  font-size: 24px;
-}
-
-.intro {
   margin: 0 0 22px;
-  color: #b9bbc7;
+  text-align: center;
+  font-size: 24px;
 }
 
 label {
@@ -113,27 +109,40 @@ input:focus {
   outline-offset: 2px;
 }
 
-.signup-button {
+.submit-button {
   width: 100%;
   margin-top: 20px;
   padding: 12px;
-  border: 0;
-  border-radius: 8px;
-  background: #ce6b40;
   color: #fff;
   font-weight: bold;
-  opacity: 0.6;
-  cursor: not-allowed;
 }
 
-.demo-note {
+.status {
+  min-height: 1.2em;
   margin: 14px 0 0;
-  color: #b9bbc7;
-  font-size: 12px;
+  color: #f5a17d;
+  font-size: 13px;
   text-align: center;
 }
 
-.site-links {
+.switch-text {
+  margin: 18px 0 0;
+  color: #b9bbc7;
+  font-size: 14px;
+  text-align: center;
+}
+
+.switch-text a {
+  color: #f5a17d;
+  text-decoration: none;
+}
+
+.switch-text a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.social-links {
   display: flex;
   justify-content: flex-start;
   gap: 12px;
@@ -146,10 +155,6 @@ input:focus {
   align-items: center;
   gap: 8px;
   padding: 10px 16px;
-  border-radius: 8px;
-  background: #ce6b40;
-  color: #fff;
-  text-decoration: none;
 }
 
 .social-button img {
@@ -164,58 +169,30 @@ input:focus {
     padding: 12px 20px;
   }
 
-  .logocenter img {
-  display: block;
-  width: min(300px, 75vw);
-  max-height: 110px;
-  object-fit: contain;
-}
-
-@media (max-height: 650px) {
-  .logocenter img {
+  .brand img {
     max-height: 76px;
   }
-}
 
+  .main {
+    padding: 45px 0 8px;
   }
 
-  .content {
-    flex: 0 0 auto;
-    padding: 8px 0;
-  }
-
-  .signup-card {
+  .auth-card {
     padding: 20px;
   }
 
-  .site-links {
+  .social-links {
     padding-top: 8px;
   }
 }
 
 @media (max-width: 420px) {
-  .site-links {
+  .social-links {
     flex-wrap: wrap;
   }
 
   .social-button {
     padding: 9px 12px;
   }
-}
-.login-prompt {
-  margin: 18px 0 0;
-  color: #b9bbc7;
-  font-size: 14px;
-  text-align: center;
-}
-
-.login-prompt a {
-  color: #f5a17d;
-  text-decoration: none;
-}
-
-.login-prompt a:hover {
-  color: #fff;
-  text-decoration: underline;
 }
 
