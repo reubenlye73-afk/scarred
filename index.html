@@ -1,59 +1,48 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Scarred</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
 </head>
-    <div class="logocenter">
-  <img src="logo.png" alt="Scarred">
-   <a href=" " class="discord">discord</a>
-   <a href="https://yapin.gg/invite/3AYTiHNSTV" class="yapin">yapin</a>
+<body>
+  <a class="login-button" href="/login">Log In</a>
 
-  <body>
-  <a class="login-link" href="/login">Log In</a>
-
-  <main>
+  <main class="page">
+    <h1 class="logo">Scarred</h1>
 
     <section class="signup-card" aria-labelledby="signup-title">
       <h2 id="signup-title">Create your account</h2>
 
-      <form>
-        <input
-          type="text"
-          name="username"
-          placeholder="Username"
-          aria-label="Username"
-          autocomplete="username"
-        >
+      <form class="signup-form">
+        <label class="sr-only" for="username">Username</label>
+        <input id="username" name="username" type="text"
+               placeholder="Username" autocomplete="username">
 
-        <input
-          type="email"
-          name="email"
-          placeholder="Email"
-          aria-label="Email"
-          autocomplete="email"
-        >
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" name="email" type="email"
+               placeholder="Email" autocomplete="email">
 
-        <input
-          type="date"
-          name="birthday"
-          aria-label="Birthday"
-          autocomplete="bday"
-        >
+        <label class="field-label" for="birthday">Birthday</label>
+        <input id="birthday" name="birthday" type="date" autocomplete="bday">
 
-        <input
-          type="password"
-          name="password"
-          placeholder="Password"
-          aria-label="Password"
-          autocomplete="new-password"
-        >
+        <label class="sr-only" for="password">Password</label>
+        <input id="password" name="password" type="password"
+               placeholder="Password" autocomplete="new-password">
 
         <button type="button" disabled>Sign Up</button>
       </form>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <a href="https://discord.gg/YOUR_INVITE_CODE"
+       target="_blank" rel="noopener noreferrer">Discord</a>
+    <a href="https://example.com/YOUR_YAPPING_PAGE"
+       target="_blank" rel="noopener noreferrer">Yapping</a>
+  </footer>
 </body>
 </html>
+
