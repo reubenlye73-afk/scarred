@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #262424;
+  color: #f5f1ef;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  height: 68px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #211f1f;
+  border-bottom: 1px solid #3a3635;
+}
+
+.topbar img {
+  display: block;
+  width: 125px;
+  max-height: 42px;
+  object-fit: contain;
+}
+
+.back-link {
+  color: #e5a083;
+  text-decoration: none;
+}
+
+.card {
+  width: min(100% - 32px, 560px);
+  margin: 64px auto;
+  padding: 32px;
+  border: 1px solid #413b39;
+  border-radius: 14px;
+  background: #302d2c;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #e5a083;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(28px, 6vw, 38px);
+}
+
+.intro {
+  color: #c2b9b5;
+  line-height: 1.5;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+label {
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #514a47;
+  border-radius: 8px;
+  background: #262424;
+  color: #f5f1ef;
+  font: inherit;
+}
+
+input[type="file"] {
+  padding: 10px;
+}
+
+small {
+  color: #aaa3a0;
+}
+
+button {
+  margin-top: 14px;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #ce6b40;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+#status {
+  min-height: 20px;
+  margin: 4px 0 0;
+  color: #e5a083;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 500px) {
+  .card {
+    margin: 28px auto;
+    padding: 24px 18px;
+  }
+}
