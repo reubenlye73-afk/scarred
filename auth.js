@@ -32,7 +32,7 @@ if (signupForm) {
     } else if (!data.session) {
       status.textContent = "Check your email for a confirmation link, then log in.";
     } else {
-      window.location.href = "app.html";
+      window.location.href = "home.html";
     }
   });
 }
@@ -51,7 +51,7 @@ if (loginForm) {
     if (error) {
       status.textContent = error.message;
     } else {
-      window.location.href = "app.html";
+      window.location.href = "home.html";
     }
   });
 }
