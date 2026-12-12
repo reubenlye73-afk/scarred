@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create — Scarred</title>
+  <link rel="stylesheet" href="create.css">
+  <script type="module" src="create.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a href="home.html"><img src="logo.png" alt="Scarred"></a>
+    <a class="back-link" href="home.html">Back home</a>
+  </header>
+
+  <main class="card">
+    <p class="eyebrow">SCARRED STUDIO</p>
+    <h1>Create an experience</h1>
+    <p class="intro">Give your project a name and upload its <code>.scrd</code> file.</p>
+
+    <form id="create-form">
+      <label for="game-name">Game name</label>
+      <input id="game-name" name="gameName" type="text" maxlength="60"
+             placeholder="My first game" required>
+
+      <label for="game-file">Game file</label>
+      <input id="game-file" name="gameFile" type="file" accept=".scrd" required>
+      <small>Only files ending in .scrd are accepted.</small>
+
+      <button id="upload-button" type="submit">Upload game</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+</body>
+</html>
