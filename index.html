@@ -3,104 +3,61 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Join My Game</title>
-    <link rel="stylesheet" href="style.css">
-<div class="content">
-  <img src="logo.png" alt="Scarred">
-  <nav>
-    <li><a class="join-button" href="login.html">Log In</a></li>
-  </nav>
-</div>
+  <title>Scarred</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
       min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      color: #f5f5f5;
-      background:
-        radial-gradient(circle at 15% 20%, #45306f 0 10%, transparent 30%),
-        radial-gradient(circle at 85% 75%, #174f58 0 10%, transparent 30%),
-        #101116;
-      font: 16px Arial, sans-serif;
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
     }
 
-    .signup-card {
-      width: min(100%, 380px);
-      padding: 28px;
-      border: 1px solid #383a45;
-      border-radius: 16px;
-      background: #1b1c24;
-      box-shadow: 0 18px 60px #0008;
+    .content {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
 
     .logo {
-      display: block;
-      width: 150px;
-      max-height: 64px;
-      object-fit: contain;
-      margin: 0 auto 22px;
+      width: min(280px, 60vw);
+      height: auto;
     }
 
-    h1, p { text-align: center; }
-    h1 { margin: 0 0 8px; font-size: 24px; }
-    p { margin: 0 0 22px; color: #b9bbc7; }
-
-    label {
-      display: block;
-      margin: 14px 0 6px;
-      color: #d8d9e0;
-      font-size: 14px;
+    nav {
+      position: absolute;
+      top: 16px;
+      right: 16px;
     }
 
-    input {
-      width: 100%;
-      padding: 12px;
-      border: 1px solid #454752;
-      border-radius: 8px;
-      background: #111218;
-      color: white;
-    }
-
-    button {
-      width: 100%;
-      margin-top: 20px;
-      padding: 12px;
-      border: 0;
+    .join-button {
+      display: inline-block;
+      padding: 10px 16px;
       border-radius: 8px;
       background: #7657e8;
       color: white;
-      font-weight: bold;
-      cursor: not-allowed;
-      opacity: .75;
+      text-decoration: none;
     }
 
-    .demo-note {
-      margin-top: 14px;
-      font-size: 12px;
+    .join-button:hover {
+      background: #6243d0;
     }
   </style>
 </head>
 <body>
-  <main class="signup-card">
-    <img class="logo" src="my-logo.png" alt="My game logo">
-    <h1>Create an account</h1>
-    <p>Join the community and start playing.</p>
+  <main class="content">
+    <img class="logo" src="logo.png" alt="Scarred">
 
-    <form>
-      <label for="username">Username</label>
-      <input id="username" type="text" placeholder="Demo only" disabled>
-
-      <label for="email">Email</label>
-      <input id="email" type="email" placeholder="Demo only" disabled>
-
-      <button type="button" disabled>Sign up</button>
-    </form>
-
-    <p class="demo-note">Visual demo only — nothing is submitted or saved.</p>
+    <nav>
+      <a class="join-button" href="login.html">Log In</a>
+    </nav>
   </main>
 </body>
 </html>
