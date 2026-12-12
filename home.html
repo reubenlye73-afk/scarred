@@ -6,6 +6,7 @@
   <title>Scarred — Home</title>
   <link rel="stylesheet" href="home.css">
   <script type="module" src="home.js"></script>
+
 </head>
 <body>
   <header class="topbar">
@@ -25,45 +26,14 @@
       <a class="nav-link" href="#discover">◈ <span>Discover</span></a>
       <a class="nav-link" href="#favorites">☆ <span>Favorites</span></a>
     </aside>
-
-    <section class="content" id="home">
-      <div class="hero">
-        <p class="eyebrow">YOUR NEXT ADVENTURE</p>
-        <h1>What will you play?</h1>
-        <p>Find a world, jump in, and make it yours.</p>
-        <a class="hero-button" href="#discover">Explore games</a>
-      </div>
-
-      <section class="game-section" id="discover">
-        <div class="section-heading">
-          <h2>Popular experiences</h2>
-          <a href="#discover">See all</a>
-        </div>
-
-        <div class="game-grid">
-          <a class="game-card" href="#discover">
-            <div class="game-art art-one"><span>🏙️</span></div>
-            <h3>City Life</h3>
-            <p>Explore the city with friends</p>
-          </a>
-          <a class="game-card" href="#discover">
-            <div class="game-art art-two"><span>🌲</span></div>
-            <h3>Wildwood</h3>
-            <p>Discover a world outdoors</p>
-          </a>
-          <a class="game-card" href="#discover">
-            <div class="game-art art-three"><span>🚀</span></div>
-            <h3>Starbound</h3>
-            <p>Set off on a space adventure</p>
-          </a>
-          <a class="game-card" href="#discover">
-            <div class="game-art art-four"><span>🏰</span></div>
-            <h3>Castle Quest</h3>
-            <p>Explore and complete quests</p>
-          </a>
-        </div>
-      </section>
-    </section>
+    <section class="game-section">
+  <div class="section-heading">
+    <h2>Your games</h2>
+    <a href="create.html">Create a game</a>
+  </div>
+  <div id="my-games" class="game-grid"></div>
+  <p id="games-status" role="status"></p>
+</section> 
   </main>
 </body>
 </html>
